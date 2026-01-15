@@ -99,7 +99,7 @@ class SwitchEnergyConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
 #### Development Commands
 ```bash
 make setup          # Initialize development environment
-make format lint    # Format and check code quality  
+make format lint    # Format and check code quality
 make commit-check   # Validate changes before commit
 make help          # Show all available commands
 ```
@@ -112,7 +112,7 @@ make help          # Show all available commands
 
 ## Component-Specific Context
 
-### Energy Generation Report  
+### Energy Generation Report
 - **Chart Integration**: ApexCharts for visualization
 - **Billing Periods**: Flexible billing cycle management
 - **Data Entry**: Service-based data input system

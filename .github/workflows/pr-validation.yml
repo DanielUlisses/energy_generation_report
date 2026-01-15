@@ -1,6 +1,7 @@
+---
 name: PR Validation
 
-on:
+'on':
   pull_request:
     branches:
       - main
@@ -19,12 +20,14 @@ jobs:
       - name: Validate manifest.json
         run: |
           echo "Validating component manifest..."
-          python -m json.tool custom_components/energy_generation_report/manifest.json > /dev/null
+          MANIFEST="custom_components/energy_generation_report/manifest.json"
+          python -m json.tool "$MANIFEST" > /dev/null
           echo "✅ Manifest is valid JSON"
 
       - name: Check version format
         run: |
-          VERSION=$(grep '"version"' custom_components/energy_generation_report/manifest.json | cut -d'"' -f4)
+          MANIFEST="custom_components/energy_generation_report/manifest.json"
+          VERSION=$(grep '"version"' "$MANIFEST" | cut -d'"' -f4)
           if [[ ! $VERSION =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
             echo "❌ Version format invalid: $VERSION (expected: X.Y.Z)"
             exit 1
@@ -34,7 +37,7 @@ jobs:
       - name: Check component structure
         run: |
           echo "Checking component file structure..."
-          
+
           # Required files
           REQUIRED_FILES=(
             "custom_components/energy_generation_report/__init__.py"
@@ -43,7 +46,7 @@ jobs:
             "custom_components/energy_generation_report/config_flow.py"
             "custom_components/energy_generation_report/const.py"
           )
-          
+
           for file in "${REQUIRED_FILES[@]}"; do
             if [ ! -f "$file" ]; then
               echo "❌ Required file missing: $file"
@@ -52,7 +55,7 @@ jobs:
               echo "✅ Found: $file"
             fi
           done
-          
+
           echo "✅ Component structure is valid"
 
       - name: Validate Python syntax

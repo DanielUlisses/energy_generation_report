@@ -6,10 +6,10 @@
   ],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/danielulisses/zigbee-devices/tree/main/custom_components/energy_generation_report",
+  "documentation": "https://github.com/danielulisses/energy-generation-report",
   "integration_type": "device",
   "iot_class": "calculated",
-  "issue_tracker": "https://github.com/danielulisses/zigbee-devices/issues",
+  "issue_tracker": "https://github.com/danielulisses/energy-generation-report/issues",
   "requirements": [],
   "version": "2.1.6"
 }

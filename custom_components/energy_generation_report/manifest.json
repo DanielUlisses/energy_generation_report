@@ -6,10 +6,10 @@
   ],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/danielulisses/energy-generation-report",
+  "documentation": "https://github.com/DanielUlisses/energy_generation_report",
   "integration_type": "device",
   "iot_class": "calculated",
-  "issue_tracker": "https://github.com/danielulisses/energy-generation-report/issues",
+  "issue_tracker": "https://github.com/DanielUlisses/energy_generation_report/issues",
   "requirements": [],
   "version": "2.1.6"
 }

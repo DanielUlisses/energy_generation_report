@@ -1,8 +1,8 @@
 # Energy Generation Report
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://github.com/hacs/integration)
-[![GitHub release](https://img.shields.io/github/release/danielulisses/energy-generation-report.svg?style=for-the-badge)](https://github.com/danielulisses/energy-generation-report/releases)
-[![GitHub stars](https://img.shields.io/github/stars/danielulisses/energy-generation-report.svg?style=for-the-badge)](https://github.com/danielulisses/energy-generation-report/stargazers)
+[![GitHub release](https://img.shields.io/github/release/DanielUlisses/energy_generation_report.svg?style=for-the-badge)](https://github.com/DanielUlisses/energy_generation_report/releases)
+[![GitHub stars](https://img.shields.io/github/stars/DanielUlisses/energy_generation_report.svg?style=for-the-badge)](https://github.com/DanielUlisses/energy_generation_report/stargazers)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg?style=for-the-badge)](https://github.com/psf/black)
 
 A comprehensive Home Assistant custom integration for solar energy generation reporting with interactive charts and billing period management.
@@ -27,7 +27,7 @@ A comprehensive Home Assistant custom integration for solar energy generation re
 2. **Add Custom Repository**:
    - Go to HACS → Integrations
    - Click the three dots menu (⋮) → Custom repositories
-   - Add repository URL: `https://github.com/danielulisses/energy-generation-report`
+   - Add repository URL: `https://github.com/DanielUlisses/energy_generation_report`
    - Category: Integration
    - Click Add
 
@@ -46,7 +46,7 @@ A comprehensive Home Assistant custom integration for solar energy generation re
 
 ```bash
 # Download the latest release
-wget https://github.com/danielulisses/energy-generation-report/releases/download/v2.x.x/energy_generation_report.zip
+wget https://github.com/DanielUlisses/energy_generation_report/releases/download/v2.x.x/energy_generation_report.zip
 
 # Extract to custom_components directory
 unzip energy_generation_report.zip -d /config/custom_components/
@@ -93,11 +93,11 @@ make commit-check
 
 ### 🐛 Issues & Bug Reports
 Found a bug? Have a feature request?
-[🔗 Open an Issue](https://github.com/danielulisses/energy-generation-report/issues/new)
+[🔗 Open an Issue](https://github.com/DanielUlisses/energy_generation_report/issues/new)
 
 ### 💡 Feature Requests
 We welcome suggestions for new features or improvements!
-[💭 Suggest a Feature](https://github.com/danielulisses/energy-generation-report/discussions)
+[💭 Suggest a Feature](https://github.com/DanielUlisses/energy_generation_report/discussions)
 
 ### ⭐ Show Support
 If this integration is helpful, please:
